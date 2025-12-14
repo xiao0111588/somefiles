@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>GUI</key>
+  <dict>
+    <key>Custom</key>
+    <dict>
+      <key>Entries</key>
+      <array>
+        <dict>
+          <key>Arguments</key>
+          <string>initrd=\initramfs-linux.img root=PARTUUID=d5d0fceb-c58e-c745-a7ff-f2f1b2824e66 rw add_efi_memmap</string>
+          <key>Path</key>
+          <string>\vmlinuz-linux</string>
+          <key>Title</key>
+          <string>Arch Linux</string>
+          <key>Type</key>
+          <string>Linux</string>
+          <key>Volume</key>
+          <string>33BA6C23-4772-294D-9053-72A49FCAEF39</string>
+          <key>VolumeType</key>
+          <string>Internal</string>
+        </dict>
+        <dict>
+          <key>Arguments</key>
+          <string>initrd=\initramfs-linux-fallback.img root=PARTUUID=d5d0fceb-c58e-c745-a7ff-f2f1b2824e66 rw debug add_efi_memmap</string>
+          <key>Path</key>
+          <string>\vmlinuz-linux</string>
+          <key>Title</key>
+          <string>Arch Linux Rescue Mode</string>
+          <key>Type</key>
+          <string>Linux</string>
+          <key>Volume</key>
+          <string>33BA6C23-4772-294D-9053-72A49FCAEF39</string>
+          <key>VolumeType</key>
+          <string>Internal</string>
+        </dict>
+      </array>
+    </dict>
+  </dict>
+</dict>
+</plist>
